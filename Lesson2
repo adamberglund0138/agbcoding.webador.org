@@ -1,3 +1,20 @@
 Lesson2
 echo
 
+// Library
+#include <stdio.h> // printf(), scanf()
+
+// Main Function
+int main(int argc, char *argv[]){
+
+   // Variables
+   char input[20];
+
+   // Get input
+   scanf("%s", input);
+
+   // Print input as output
+   printf("%s", input);
+
+   return 0;
+}
