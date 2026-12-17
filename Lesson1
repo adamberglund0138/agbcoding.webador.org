@@ -1,0 +1,14 @@
+lesson1
+hello world 
+
+// Library
+#include <stdio.h> // printf()
+
+// Main Function
+int main(int argc, char *argv[]){
+
+   // Print hello world
+   printf("Hello World!");
+
+   retrun 0;
+}
