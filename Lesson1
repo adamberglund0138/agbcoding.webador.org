@@ -10,5 +10,5 @@ int main(int argc, char *argv[]){
    // Print hello world
    printf("Hello World!");
 
-   retrun 0;
+   return 0;
 }
